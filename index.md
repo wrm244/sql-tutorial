@@ -1,14 +1,14 @@
 ---
 layout: home
-title: PostgreSQL 19 SQL 系统教程
-description: 面向开发者与准 DBA 的 PostgreSQL 19 系统教程：从查询思维到生产实战，24 章 + 4 附录，案例驱动、可运行。
+title: SQL 从入门到进阶：基于 PostgreSQL
+description: 面向 SQL 初学者与进阶开发者的 PostgreSQL 19 系统教程：从基础查询到事务、索引、性能调优与生产实战，24 章 + 4 附录，案例驱动、可运行。
 hero:
-  name: PostgreSQL 19
-  text: SQL 系统教程
-  tagline: 从查询思维到生产实战 · 24 章 + 4 附录 · 基于 PostgreSQL 19 官方文档与可运行实验
+  name: SQL 从入门到进阶
+  text: 基于 PostgreSQL
+  tagline: 从基础查询到索引、事务、性能调优与生产实战 · 24 章 + 4 附录 · 基于 PostgreSQL 19
   image:
     src: /favicon.svg
-    alt: PostgreSQL 19 SQL 教程
+    alt: SQL 从入门到进阶：基于 PostgreSQL
   actions:
     - theme: brand
       text: 开始阅读
@@ -20,8 +20,8 @@ hero:
       text: GitHub 仓库
       link: https://github.com/wrm244/sql-tutorial
 features:
-  - title: 24 章系统教程
-    details: 从 SELECT、JOIN、窗口函数到事务、索引、分区、PL/pgSQL、安全、备份恢复与综合实战，按知识依赖递进。
+  - title: 从 SQL 入门到进阶
+    details: 从 SELECT、JOIN、窗口函数到事务、索引、分区、PL/pgSQL、安全、备份恢复与综合实战，面向 SQL 零基础到进阶读者按依赖递进。
   - title: PostgreSQL 19 新特性
     details: REPACK、WAIT FOR LSN、ON CONFLICT DO SELECT、COPY JSON、窗口 IGNORE NULLS、逻辑复制序列等均有专题章节与实测。
   - title: 1300+ 可运行 SQL

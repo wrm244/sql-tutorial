@@ -73,8 +73,8 @@ const sidebar = [
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: 'PostgreSQL 19 SQL 系统教程',
-  description: '面向开发者与准 DBA 的 PostgreSQL 19 系统教程：从查询思维到生产实战，24 章 + 4 附录，案例驱动、可运行、覆盖新特性与生产运维。',
+  title: 'SQL 从入门到进阶：基于 PostgreSQL',
+  description: '面向 SQL 初学者与进阶开发者的 PostgreSQL 19 系统教程：从基础查询到事务、索引、性能调优与生产实战，24 章 + 4 附录，案例驱动、可运行。',
   base: `/${REPO}/`,
   srcExclude: ['README.md'],
   cleanUrls: true,
@@ -83,8 +83,8 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `/${REPO}/favicon.svg` }],
     ['meta', { name: 'theme-color', content: '#336791' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'PostgreSQL 19 SQL 系统教程' }],
-    ['meta', { property: 'og:description', content: '从查询思维到生产实战：24 章 + 4 附录，基于 PostgreSQL 19 的可运行 SQL 教程。' }],
+    ['meta', { property: 'og:title', content: 'SQL 从入门到进阶：基于 PostgreSQL' }],
+    ['meta', { property: 'og:description', content: '从 SQL 基础查询到事务、索引、性能调优与生产实战：24 章 + 4 附录，基于 PostgreSQL 19 的可运行 SQL 教程。' }],
     ['meta', { property: 'og:url', content: SITE_URL }]
   ],
   markdown: {

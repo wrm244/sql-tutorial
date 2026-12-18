@@ -1411,7 +1411,7 @@ ALTER SERVER
 ```mermaid
 flowchart LR
     A[文本 / 图片 / 音频] --> B[嵌入模型]
-    B --> C[向量 vector(维度)]
+    B --> C["向量 vector(维度)"]
     C --> D[(book_embeddings 表)]
     D --> E{查询方式}
     E -->|无索引| F[精确扫描<br/>顺序计算距离]

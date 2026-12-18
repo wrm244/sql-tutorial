@@ -12,8 +12,33 @@
   --vp-c-brand-soft: rgba(127, 178, 214, 0.16);
 }
 
-.vp-doc .mermaid-diagram {
+.vp-doc .mermaid-block {
   margin: 24px 0;
+}
+
+.vp-doc .mermaid-hint {
+  margin-bottom: 6px;
+  color: var(--vp-c-text-3);
+  font-size: 12px;
+  text-align: right;
+}
+
+.vp-doc .mermaid-diagram {
+  margin: 0;
+  scrollbar-width: thin;
+}
+
+.vp-doc .mermaid-diagram::-webkit-scrollbar {
+  height: 8px;
+}
+
+.vp-doc .mermaid-diagram::-webkit-scrollbar-thumb {
+  background: var(--vp-c-divider);
+  border-radius: 999px;
+}
+
+.vp-doc .mermaid-diagram {
+  margin: 0;
   padding: 16px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 12px;
@@ -22,14 +47,25 @@
 }
 
 .vp-doc .mermaid-svg {
-  display: flex;
-  justify-content: center;
-  min-width: 320px;
+  display: block;
+  width: max-content;
+  min-width: 100%;
 }
 
 .vp-doc .mermaid-svg svg {
-  max-width: 100%;
+  display: block;
+  max-width: none;
   height: auto;
+  margin: 0 auto;
+}
+
+/* Mermaid HTML labels live in foreignObject; VitePress prose margins/line-height
+   must not leak into them, otherwise multi-line labels get clipped. */
+.vp-doc .mermaid-diagram foreignObject p,
+.vp-doc .mermaid-diagram foreignObject div,
+.vp-doc .mermaid-diagram foreignObject span {
+  margin: 0 !important;
+  line-height: 1.35 !important;
 }
 
 .vp-doc .mermaid-loading {

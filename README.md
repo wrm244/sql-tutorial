@@ -1,8 +1,8 @@
-# PostgreSQL 19 SQL 系统教程
+# SQL 从入门到进阶：基于 PostgreSQL 19
 
 > 🌐 **在线阅读**：[https://wrm244.github.io/sql-tutorial/](https://wrm244.github.io/sql-tutorial/)
 
-从查询思维到生产实战
+从基础查询到索引、事务、性能调优与生产实战
 
 ## 写在前面
 

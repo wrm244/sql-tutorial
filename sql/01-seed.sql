@@ -1,5 +1,5 @@
 -- ============================================================
--- 《PostgreSQL 19 SQL 系统教程》示例数据
+-- 《SQL 从入门到进阶：基于 PostgreSQL 19》示例数据
 -- 文件：01-seed.sql
 -- 前置：已执行 00-schema.sql
 -- 运行：psql -d pgbook -v ON_ERROR_STOP=1 -f sql/01-seed.sql
