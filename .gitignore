@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+postgresql-19-A4.pdf
+.obsidian/
+
+# VitePress
+.vitepress/cache/
+.vitepress/dist/
+
+# IDE
+.openidea/
