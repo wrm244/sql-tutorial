@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitepress'
 
-const REPO = 'postgresql-19-tutorial'
+const REPO = 'sql-tutorial'
 const OWNER = 'wrm244'
 const SITE_URL = `https://${OWNER}.github.io/${REPO}/`
 

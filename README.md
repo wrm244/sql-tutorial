@@ -1,6 +1,6 @@
 # PostgreSQL 19 SQL 系统教程
 
-> 🌐 **在线阅读**：[https://wrm244.github.io/postgresql-19-tutorial/](https://wrm244.github.io/postgresql-19-tutorial/)
+> 🌐 **在线阅读**：[https://wrm244.github.io/sql-tutorial/](https://wrm244.github.io/sql-tutorial/)
 
 从查询思维到生产实战
 

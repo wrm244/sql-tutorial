@@ -18,7 +18,7 @@ hero:
       link: /guide
     - theme: alt
       text: GitHub 仓库
-      link: https://github.com/wrm244/postgresql-19-tutorial
+      link: https://github.com/wrm244/sql-tutorial
 features:
   - title: 24 章系统教程
     details: 从 SELECT、JOIN、窗口函数到事务、索引、分区、PL/pgSQL、安全、备份恢复与综合实战，按知识依赖递进。
@@ -37,27 +37,27 @@ features:
 ## 内容结构
 
 <div class="tutorial-grid">
-  <a class="tutorial-card" href="/postgresql-19-tutorial/chapters/01-overview">
+  <a class="tutorial-card" href="/sql-tutorial/chapters/01-overview">
     <strong>开始 · 第 1–5 章</strong>
     <span>PostgreSQL 全景、示例库、SELECT、数据类型与函数，建立可复用的 SQL 基础。</span>
   </a>
-  <a class="tutorial-card" href="/postgresql-19-tutorial/chapters/06-joins">
+  <a class="tutorial-card" href="/sql-tutorial/chapters/06-joins">
     <strong>查询进阶 · 第 6–9 章</strong>
     <span>多表 JOIN、聚合汇总、子查询与 CTE、窗口函数，解决真实分析查询。</span>
   </a>
-  <a class="tutorial-card" href="/postgresql-19-tutorial/chapters/10-dml-merge">
+  <a class="tutorial-card" href="/sql-tutorial/chapters/10-dml-merge">
     <strong>修改与事务 · 第 10–12 章</strong>
     <span>MERGE、ON CONFLICT、MVCC、锁、VACUUM、约束、视图、物化视图与触发器。</span>
   </a>
-  <a class="tutorial-card" href="/postgresql-19-tutorial/chapters/13-indexes-explain">
+  <a class="tutorial-card" href="/sql-tutorial/chapters/13-indexes-explain">
     <strong>性能与形态 · 第 13–17 章</strong>
     <span>索引与 EXPLAIN、高级查询模式、JSON/SQL/JSON、全文检索与分区表。</span>
   </a>
-  <a class="tutorial-card" href="/postgresql-19-tutorial/chapters/18-plpgsql">
+  <a class="tutorial-card" href="/sql-tutorial/chapters/18-plpgsql">
     <strong>程序与生产 · 第 18–23 章</strong>
     <span>PL/pgSQL、安全与 RLS、备份监控调优、扩展、SQL 工程化与 PG 19 新特性。</span>
   </a>
-  <a class="tutorial-card" href="/postgresql-19-tutorial/chapters/24-capstone">
+  <a class="tutorial-card" href="/sql-tutorial/chapters/24-capstone">
     <strong>综合实战 · 第 24 章</strong>
     <span>从需求、数据模型、索引、分区、权限到监控与故障排查，完成书店系统设计与优化。</span>
   </a>
@@ -74,6 +74,6 @@ features:
 ## 配套资源
 
 - [学习指南：环境准备、学习路线与运行方式](/guide)
-- [示例库 SQL：`00-schema.sql`](https://github.com/wrm244/postgresql-19-tutorial/blob/main/sql/00-schema.sql)
-- [示例库数据：`01-seed.sql`](https://github.com/wrm244/postgresql-19-tutorial/blob/main/sql/01-seed.sql)
-- [GitHub 仓库与问题反馈](https://github.com/wrm244/postgresql-19-tutorial)
+- [示例库 SQL：`00-schema.sql`](https://github.com/wrm244/sql-tutorial/blob/main/sql/00-schema.sql)
+- [示例库数据：`01-seed.sql`](https://github.com/wrm244/sql-tutorial/blob/main/sql/01-seed.sql)
+- [GitHub 仓库与问题反馈](https://github.com/wrm244/sql-tutorial)

@@ -172,9 +172,9 @@ flowchart TB
 
 ## 配套文件
 
-- [`sql/00-schema.sql`](https://github.com/wrm244/postgresql-19-tutorial/blob/main/sql/00-schema.sql)：示例库结构
-- [`sql/01-seed.sql`](https://github.com/wrm244/postgresql-19-tutorial/blob/main/sql/01-seed.sql)：示例数据
+- [`sql/00-schema.sql`](https://github.com/wrm244/sql-tutorial/blob/main/sql/00-schema.sql)：示例库结构
+- [`sql/01-seed.sql`](https://github.com/wrm244/sql-tutorial/blob/main/sql/01-seed.sql)：示例数据
 - [附录 B：示例库结构](/chapters/appendix-b-schema) 对表、约束、索引与数据规模做了汇总
-- [GitHub 仓库](https://github.com/wrm244/postgresql-19-tutorial)：问题反馈与本地克隆
+- [GitHub 仓库](https://github.com/wrm244/sql-tutorial)：问题反馈与本地克隆
 
 现在从[第 1 章 PostgreSQL 与 SQL 全景](/chapters/01-overview)开始。
