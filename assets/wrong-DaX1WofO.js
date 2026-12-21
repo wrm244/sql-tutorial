@@ -1,0 +1,1 @@
+import{r as e,s as t}from"./app-D7MU4Ztv.js";import{t as n}from"./plugin-vue_export-helper-BDNMzG2s.js";var r=JSON.parse(`{"path":"/wrong.html","title":"错题本","lang":"zh-CN","frontmatter":{"title":"错题本","layout":"Wrong"},"headers":[]}`),i=n({name:`wrong.md`},[[`render`,function(n,r,i,a,o,s){return t(),e(`div`)}]]);export{r as _pageData,i as default};

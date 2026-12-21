@@ -1,0 +1,1 @@
+import{r as e,s as t}from"./app-D7MU4Ztv.js";import{t as n}from"./plugin-vue_export-helper-BDNMzG2s.js";var r=JSON.parse(`{"path":"/","title":"学习台","lang":"zh-CN","frontmatter":{"title":"学习台","layout":"Home"},"headers":[]}`),i=n({name:`index.md`},[[`render`,function(n,r,i,a,o,s){return t(),e(`div`)}]]);export{r as _pageData,i as default};

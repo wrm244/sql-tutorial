@@ -1,0 +1,52 @@
+{
+  "id": "./",
+  "name": "SQL 50 · 通关自习室",
+  "short_name": "SQL 50",
+  "description": "PostgreSQL 19 · 50 天 SQL 渐进学习：每日讲义、可运行 SQL、随堂自测、错题本与学习计划，安装后离线也能一天天练。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f1eef4",
+  "theme_color": "#5f3b7a",
+  "categories": ["education", "books", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "pwa/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "学习台",
+      "short_name": "学习台",
+      "description": "查看学习进度，继续今天的一天",
+      "url": "./",
+      "icons": [{ "src": "pwa/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "50 天计划",
+      "short_name": "计划",
+      "description": "按阶段查看 50 天学习计划",
+      "url": "./plan.html",
+      "icons": [{ "src": "pwa/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "错题本",
+      "short_name": "错题本",
+      "description": "重做和攻克自测错题",
+      "url": "./wrong.html",
+      "icons": [{ "src": "pwa/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "SQL 速查",
+      "short_name": "速查",
+      "description": "语法、命令与易错点一页速览",
+      "url": "./cheatsheet.html",
+      "icons": [{ "src": "pwa/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

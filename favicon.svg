@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="SQL 50">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a5399"/>
+      <stop offset="1" stop-color="#4a2d61"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#g)"/>
+  <rect x="17" y="17" width="94" height="94" rx="10" fill="none" stroke="#fbf7ff" stroke-opacity=".26" stroke-width="4"/>
+  <ellipse cx="64" cy="39" rx="31" ry="11" fill="#fbf7ff" fill-opacity=".96"/>
+  <path d="M33 39v22c0 6.1 13.9 11 31 11s31-4.9 31-11V39" fill="none" stroke="#fbf7ff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M33 61v22c0 6.1 13.9 11 31 11s31-4.9 31-11V61" fill="none" stroke="#fbf7ff" stroke-width="6" stroke-linecap="round" opacity=".72"/>
+  <rect x="88" y="24" width="14" height="14" fill="#bf3b2e"/>
+</svg>

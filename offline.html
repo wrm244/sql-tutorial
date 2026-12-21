@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#5f3b7a" />
+    <meta name="robots" content="noindex" />
+    <title>离线中 · SQL 50</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f1eef4;
+        --surface: #fdfcfe;
+        --border: #d3c9dd;
+        --border-strong: #a69ab6;
+        --text: #211a2b;
+        --text-2: #4a3e5b;
+        --muted: #746786;
+        --primary: #5f3b7a;
+        --primary-bg: #5f3b7a;
+        --on-primary: #fbf7ff;
+        --vermilion: #bf3b2e;
+        --green: #2a7355;
+        --font-sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system,
+          BlinkMacSystemFont, "Segoe UI", sans-serif;
+        --font-serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", Georgia, serif;
+        --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --bg: #17121f;
+          --surface: #1f182a;
+          --border: #3c3150;
+          --border-strong: #5d4d75;
+          --text: #eee7f5;
+          --text-2: #cabfda;
+          --muted: #9c8eb1;
+          --primary: #c7a9e6;
+          --primary-bg: #6b478c;
+          --on-primary: #fcf8ff;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        min-height: 100%;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: 28px 18px calc(28px + env(safe-area-inset-bottom, 0px));
+        background-color: var(--bg);
+        background-image: linear-gradient(rgba(95, 59, 122, 0.055) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(95, 59, 122, 0.055) 1px, transparent 1px);
+        background-size: 28px 28px;
+        color: var(--text);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+      }
+      .offline-card {
+        width: min(520px, 100%);
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--primary);
+        border-radius: 2px;
+        padding: 30px 30px 26px;
+        box-shadow: 0 22px 48px -18px rgba(36, 24, 48, 0.28);
+      }
+      .offline-brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--font-serif);
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--text-2);
+        letter-spacing: 0.02em;
+      }
+      .offline-brand svg {
+        color: var(--primary);
+        flex-shrink: 0;
+      }
+      .offline-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: 22px;
+        padding: 3px 8px;
+        border: 1px solid var(--border);
+        border-radius: 2px;
+        background: var(--bg);
+        color: var(--muted);
+        font-family: var(--font-mono);
+        font-size: 11px;
+        font-weight: 600;
+      }
+      .offline-badge i {
+        width: 6px;
+        height: 6px;
+        background: var(--vermilion);
+        border-radius: 50%;
+      }
+      h1 {
+        margin: 14px 0 10px;
+        font-family: var(--font-serif);
+        font-size: clamp(1.55rem, 5vw, 1.95rem);
+        font-weight: 700;
+        line-height: 1.3;
+        letter-spacing: 0.01em;
+        text-wrap: balance;
+      }
+      p {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.85;
+        color: var(--text-2);
+      }
+      .offline-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 22px;
+      }
+      .offline-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-height: 38px;
+        padding: 8px 16px;
+        border: 1px solid transparent;
+        border-radius: 2px;
+        font: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        line-height: 1.25;
+        text-decoration: none;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .offline-btn--primary {
+        background: var(--primary-bg);
+        border-color: var(--primary-bg);
+        color: var(--on-primary);
+      }
+      .offline-btn--soft {
+        background: var(--surface);
+        border-color: var(--border);
+        color: var(--text);
+      }
+      .offline-btn:hover {
+        filter: brightness(1.06);
+      }
+      .offline-btn--soft:hover {
+        border-color: var(--border-strong);
+      }
+      .offline-tip {
+        margin-top: 20px;
+        padding-top: 14px;
+        border-top: 1px solid var(--border);
+        font-size: 12.5px;
+        line-height: 1.75;
+        color: var(--muted);
+      }
+      @media (max-width: 480px) {
+        .offline-card {
+          padding: 24px 20px 22px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="offline-card">
+      <span class="offline-brand">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+          <path d="M12 3 21 7.8 12 12.6 3 7.8 12 3Z" fill="currentColor" fill-opacity=".95" />
+          <path
+            d="M3 12.2 12 17 21 12.2"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            opacity=".78"
+          />
+          <path
+            d="M3 16.4 12 21.2 21 16.4"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            opacity=".5"
+          />
+        </svg>
+        SQL 50 · 通关自习室
+      </span>
+      <div class="offline-badge"><i></i>离线中</div>
+      <h1>这一页还没有离线保存</h1>
+      <p>你当前处于离线状态，这个页面尚未缓存到本机。可以先回到学习台阅读已经保存的内容；联网后再把全部 50 天保存下来，断网就能完整学习。</p>
+      <div class="offline-actions">
+        <a class="offline-btn offline-btn--primary" href="/sql-tutorial/">回到学习台</a>
+        <button class="offline-btn offline-btn--soft" type="button" onclick="window.location.reload()">重新加载</button>
+      </div>
+      <p class="offline-tip">学习记录仍保存在这台设备的浏览器里，不会因为离线而丢失；联网后建议在首页「离线使用」里保存全部内容。</p>
+    </main>
+  </body>
+</html>
